@@ -63,6 +63,9 @@ const SLOT_LINES: { name: string; coords: [number, number][] }[] = [
   { name: '上ライン', coords: [[0, 0], [0, 1], [0, 2]] },
   { name: '中ライン', coords: [[1, 0], [1, 1], [1, 2]] },
   { name: '下ライン', coords: [[2, 0], [2, 1], [2, 2]] },
+  { name: '左たてライン', coords: [[0, 0], [1, 0], [2, 0]] },
+  { name: '中たてライン', coords: [[0, 1], [1, 1], [2, 1]] },
+  { name: '右たてライン', coords: [[0, 2], [1, 2], [2, 2]] },
   { name: '右下がり斜め', coords: [[0, 0], [1, 1], [2, 2]] },
   { name: '右上がり斜め', coords: [[2, 0], [1, 1], [0, 2]] },
 ];
@@ -688,7 +691,7 @@ export function KaijuCasino({
         <div className="dq-window p-4 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="text-sm sm:text-base font-black text-yellow-300">
-              🎰 5ライン 怪獣スロット
+              🎰 8ライン 怪獣スロット（たて・よこ・ななめ全対応！）
             </div>
             {metalSpinsLeft > 0 && (
               <span className="px-3 py-1 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500 text-white font-black text-xs border border-white animate-pulse">
@@ -714,7 +717,7 @@ export function KaijuCasino({
                     : 'bg-slate-900 text-slate-300 border-white/15'
                 }`}
               >
-                {rate}枚台（5ライン:{rate * 5}枚）
+                {rate}枚台（8ライン:{rate * 5}枚）
               </button>
             ))}
           </div>
