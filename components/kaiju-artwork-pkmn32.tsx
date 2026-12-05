@@ -233,25 +233,31 @@ function VolcaronaSvg({ primary, secondary, accent, outline, silhouette }: Pkmn3
    💧 みず系 8体
    ========================================================================== */
 
-/** ゼニガメ */
-function SquirtleSvg({ primary, secondary, accent, outline, silhouette }: Pkmn32SvgPartProps) {
-  const blue = silhouette ? primary : '#38bdf8';
-  const shell = silhouette ? secondary : '#92400e';
-  const belly = silhouette ? accent : '#fef08a';
+/** アシレーヌ */
+function PrimarinaSvg({ primary, secondary, accent, outline, silhouette }: Pkmn32SvgPartProps) {
+  const hair = silhouette ? primary : '#38bdf8';
+  const body = silhouette ? secondary : '#f8fafc';
+  const pink = silhouette ? accent : '#f472b6';
   return (
     <g stroke={outline} strokeWidth="3.5" strokeLinejoin="round">
-      <path d="M158 182 Q212 192, 206 146 Q182 146, 174 166 Z" fill={blue} />
-      <ellipse cx="106" cy="218" rx="14" ry="12" fill={blue} />
-      <ellipse cx="154" cy="218" rx="14" ry="12" fill={blue} />
-      <ellipse cx="130" cy="166" rx="44" ry="42" fill={shell} />
-      <ellipse cx="130" cy="168" rx="32" ry="34" fill={belly} />
-      <ellipse cx="86" cy="154" rx="14" ry="10" fill={blue} />
-      <ellipse cx="174" cy="154" rx="14" ry="10" fill={blue} />
-      <circle cx="130" cy="96" r="34" fill={blue} />
-      {/* ゼニガメ団のかっこいいサングラス */}
-      <polygon points="102,88 128,88 122,102 104,98" fill="#0f172a" />
-      <polygon points="158,88 132,88 138,102 156,98" fill="#0f172a" />
-      <path d="M116 112 Q130 122, 144 112" fill="none" stroke="#0f172a" strokeWidth="3" strokeLinecap="round" />
+      {/* 尾びれと長い水色の髪 */}
+      <path d="M98 188 Q68 214, 52 204 Q68 184, 96 176 Z" fill={hair} />
+      <path d="M162 188 Q192 214, 208 204 Q192 184, 164 176 Z" fill={hair} />
+      <path d="M104 82 Q70 116, 76 164 Q96 146, 112 114 Z" fill={hair} />
+      <path d="M156 82 Q190 116, 184 164 Q164 146, 148 114 Z" fill={hair} />
+      {/* 体とヒレのフリル */}
+      <ellipse cx="130" cy="170" rx="34" ry="44" fill={body} />
+      <path d="M92 152 Q130 170, 168 152 Q156 176, 130 174 Q104 176, 92 152 Z" fill={hair} />
+      <circle cx="130" cy="158" r="7" fill={pink} />
+      {/* 頭部・真珠のティアラ・目 */}
+      <circle cx="130" cy="96" r="28" fill={body} />
+      <polygon points="114,72 130,52 146,72" fill={pink} />
+      <circle cx="130" cy="64" r="5" fill="#f8fafc" />
+      <ellipse cx="120" cy="96" rx="4" ry="5" fill="#0ea5e9" />
+      <ellipse cx="140" cy="96" rx="4" ry="5" fill="#0ea5e9" />
+      <circle cx="130" cy="104" r="3" fill={pink} />
+      {/* 歌う水のバルーン */}
+      <circle cx="192" cy="94" r="20" fill="#7dd3fc" fillOpacity="0.55" />
     </g>
   );
 }
@@ -652,25 +658,32 @@ function DecidueyeSvg({ primary, secondary, accent, outline, silhouette }: Pkmn3
   );
 }
 
-/** マスカーニャ */
-function MeowscaradaSvg({ primary, secondary, accent, outline, silhouette }: Pkmn32SvgPartProps) {
+/** オーガポン */
+function OgerponSvg({ primary, secondary, accent, outline, silhouette }: Pkmn32SvgPartProps) {
   const green = silhouette ? primary : '#22c55e';
-  const dark = silhouette ? secondary : '#1e293b';
-  const pink = silhouette ? accent : '#ec4899';
+  const orange = silhouette ? secondary : '#f97316';
+  const gold = silhouette ? accent : '#fde047';
   return (
     <g stroke={outline} strokeWidth="3.5" strokeLinejoin="round">
-      <path d="M94 118 L48 202 L114 196 Z" fill={dark} />
-      <path d="M166 118 L212 202 L146 196 Z" fill={dark} />
-      <path d="M104 166 L98 226 L122 226 L124 174 Z" fill={dark} />
-      <path d="M156 166 L162 226 L138 226 L136 174 Z" fill={dark} />
-      <ellipse cx="130" cy="148" rx="26" ry="38" fill="#f8fafc" />
-      <circle cx="130" cy="126" r="12" fill={pink} />
-      <polygon points="102,72 86,32 118,58" fill={green} />
-      <polygon points="158,72 174,32 142,58" fill={green} />
-      <ellipse cx="130" cy="86" rx="26" ry="22" fill="#f8fafc" />
-      <polygon points="104,76 130,90 156,76 146,66 114,66" fill={green} />
-      <circle cx="118" cy="84" r="4" fill={pink} />
-      <circle cx="142" cy="84" r="4" fill={pink} />
+      {/* 葉っぱのマントと体 */}
+      <path d="M88 122 L54 206 L112 204 Z" fill={green} />
+      <path d="M172 122 L206 206 L148 204 Z" fill={green} />
+      <ellipse cx="130" cy="168" rx="28" ry="42" fill="#15803d" />
+      <ellipse cx="114" cy="218" rx="12" ry="10" fill="#166534" />
+      <ellipse cx="146" cy="218" rx="12" ry="10" fill="#166534" />
+      {/* ツタこんぼう */}
+      <path d="M168 156 L210 102 L220 112 L176 164 Z" fill="#16a34a" />
+      <circle cx="212" cy="106" r="10" fill={gold} />
+      {/* みどりのおめん */}
+      <ellipse cx="130" cy="92" rx="34" ry="30" fill={green} />
+      <polygon points="104,70 92,42 118,60" fill={orange} />
+      <polygon points="156,70 168,42 142,60" fill={orange} />
+      <ellipse cx="130" cy="64" rx="12" ry="8" fill={gold} />
+      <ellipse cx="116" cy="92" rx="6" ry="5" fill={gold} />
+      <ellipse cx="144" cy="92" rx="6" ry="5" fill={gold} />
+      <circle cx="116" cy="92" r="2.5" fill="#0f172a" />
+      <circle cx="144" cy="92" r="2.5" fill="#0f172a" />
+      <path d="M120 106 Q130 114, 140 106" fill="none" stroke="#0f172a" strokeWidth="3" strokeLinecap="round" />
     </g>
   );
 }
@@ -811,8 +824,8 @@ export function renderPokemon32ExtendedSvg(
       return <VolcaronaSvg {...partProps} />;
 
     // 💧 みず
-    case 'water-pkmn-squirtle':
-      return <SquirtleSvg {...partProps} />;
+    case 'water-pkmn-primarina':
+      return <PrimarinaSvg {...partProps} />;
     case 'water-pkmn-lapras':
       return <LaprasSvg {...partProps} />;
     case 'water-pkmn-vaporeon':
@@ -851,8 +864,8 @@ export function renderPokemon32ExtendedSvg(
       return <SceptileSvg {...partProps} />;
     case 'nature-pkmn-decidueye':
       return <DecidueyeSvg {...partProps} />;
-    case 'nature-pkmn-meowscarada':
-      return <MeowscaradaSvg {...partProps} />;
+    case 'nature-pkmn-ogerpon':
+      return <OgerponSvg {...partProps} />;
     case 'nature-pkmn-dragonite':
       return <DragoniteSvg {...partProps} />;
     case 'nature-pkmn-snorlax':
