@@ -3,6 +3,7 @@
 import React from 'react';
 import { ElementId, KaijuTypeId, CreatureCategory, InsectVisualStyle, getElementMeta } from '@/lib/kaiju-data';
 import { renderDragonBallExtendedSvg } from './kaiju-artwork-db';
+import { renderPokemon32ExtendedSvg } from './kaiju-artwork-pkmn32';
 
 interface EggProps {
   element: ElementId;
@@ -10807,6 +10808,8 @@ function KaijuSpecificSvgDispatcher({
     default: {
       const dbExtended = renderDragonBallExtendedSvg(resolvedId, partProps);
       if (dbExtended) return dbExtended;
+      const pkmn32Extended = renderPokemon32ExtendedSvg(resolvedId, partProps);
+      if (pkmn32Extended) return pkmn32Extended;
       if (resolvedId.includes('kabuto')) return <YHornBeetleSvg {...partProps} />;
       if (resolvedId.includes('kuwagata')) return <OJawStagSvg {...partProps} />;
       if (resolvedId.includes('hunter')) return <MantisSvg {...partProps} />;
