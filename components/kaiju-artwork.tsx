@@ -10174,6 +10174,10 @@ function MantisSvg({ primary, secondary, accent, eyeColor, outline, silhouette }
         <polygon points="70,120 55,100 68,110" fill={accent} />
         {/* 右カマ（画面向かって右） */}
         <path d="M138 105 L175 85 L190 120 L180 135 L170 105 Z" />
+        <polygon points="190,120 205,100 192,110" fill={accent} />
+      </g>
+      {/* 逆三角形の頭部 */}
+      <polygon points="110,65 150,65 130,95" fill={primary} />
       {/* 長い触角 */}
       <line x1="122" y1="65" x2="105" y2="25" stroke={secondary} strokeWidth="2.5" />
       <line x1="138" y1="65" x2="155" y2="25" stroke={secondary} strokeWidth="2.5" />
