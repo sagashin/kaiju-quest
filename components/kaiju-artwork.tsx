@@ -5,6 +5,7 @@ import { ElementId, KaijuTypeId, CreatureCategory, InsectVisualStyle, getElement
 import { renderDragonBallExtendedSvg } from './kaiju-artwork-db';
 import { renderPokemon32ExtendedSvg } from './kaiju-artwork-pkmn32';
 import { renderKaiju40ExtendedSvg } from './kaiju-artwork-kaiju40';
+import { renderSoccer32ExtendedSvg } from './kaiju-artwork-soccer32';
 
 interface EggProps {
   element: ElementId;
@@ -10173,9 +10174,6 @@ function MantisSvg({ primary, secondary, accent, eyeColor, outline, silhouette }
         <polygon points="70,120 55,100 68,110" fill={accent} />
         {/* 右カマ（画面向かって右） */}
         <path d="M138 105 L175 85 L190 120 L180 135 L170 105 Z" />
-        <polygon points="190,120 205,100 192,110" fill={accent} />
-      </g>
-      {/* 逆三角形の頭部 */}
       {/* 長い触角 */}
       <line x1="122" y1="65" x2="105" y2="25" stroke={secondary} strokeWidth="2.5" />
       <line x1="138" y1="65" x2="155" y2="25" stroke={secondary} strokeWidth="2.5" />
@@ -10812,6 +10810,8 @@ function KaijuSpecificSvgDispatcher({
       if (pkmn32Extended) return pkmn32Extended;
       const kaiju40Extended = renderKaiju40ExtendedSvg(resolvedId, partProps);
       if (kaiju40Extended) return kaiju40Extended;
+      const soccer32Extended = renderSoccer32ExtendedSvg(resolvedId, partProps);
+      if (soccer32Extended) return soccer32Extended;
       if (resolvedId.includes('kabuto')) return <YHornBeetleSvg {...partProps} />;
       if (resolvedId.includes('kuwagata')) return <OJawStagSvg {...partProps} />;
       if (resolvedId.includes('hunter')) return <MantisSvg {...partProps} />;
