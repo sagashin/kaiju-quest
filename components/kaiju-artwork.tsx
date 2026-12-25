@@ -4,6 +4,7 @@ import React from 'react';
 import { ElementId, KaijuTypeId, CreatureCategory, InsectVisualStyle, getElementMeta } from '@/lib/kaiju-data';
 import { renderDragonBallExtendedSvg } from './kaiju-artwork-db';
 import { renderPokemon32ExtendedSvg } from './kaiju-artwork-pkmn32';
+import { renderKaiju40ExtendedSvg } from './kaiju-artwork-kaiju40';
 
 interface EggProps {
   element: ElementId;
@@ -10175,7 +10176,6 @@ function MantisSvg({ primary, secondary, accent, eyeColor, outline, silhouette }
         <polygon points="190,120 205,100 192,110" fill={accent} />
       </g>
       {/* 逆三角形の頭部 */}
-      <polygon points="110,65 150,65 130,95" fill={primary} />
       {/* 長い触角 */}
       <line x1="122" y1="65" x2="105" y2="25" stroke={secondary} strokeWidth="2.5" />
       <line x1="138" y1="65" x2="155" y2="25" stroke={secondary} strokeWidth="2.5" />
@@ -10810,6 +10810,8 @@ function KaijuSpecificSvgDispatcher({
       if (dbExtended) return dbExtended;
       const pkmn32Extended = renderPokemon32ExtendedSvg(resolvedId, partProps);
       if (pkmn32Extended) return pkmn32Extended;
+      const kaiju40Extended = renderKaiju40ExtendedSvg(resolvedId, partProps);
+      if (kaiju40Extended) return kaiju40Extended;
       if (resolvedId.includes('kabuto')) return <YHornBeetleSvg {...partProps} />;
       if (resolvedId.includes('kuwagata')) return <OJawStagSvg {...partProps} />;
       if (resolvedId.includes('hunter')) return <MantisSvg {...partProps} />;
